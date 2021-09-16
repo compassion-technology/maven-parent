@@ -1,0 +1,5 @@
+---
+include:
+  project: "ElderResearch/devops/templates/gitlab-ci"
+  ref: "0.0.5"
+  file: "/Maven.deploy.gitlab-ci.yml"
