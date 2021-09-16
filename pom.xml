@@ -13,7 +13,7 @@
 	<artifactId>maven-parent</artifactId>
 	<name>Compassion Maven Parent</name>
 	<description>The root parent POM for Compassion projects, specifying GitLab packages as the dependency repository.</description>
-	<version>0.0.1-SNAPSHOT</version>
+	<version>0.0.2-SNAPSHOT</version>
 	<inceptionYear>2021</inceptionYear>
     <packaging>pom</packaging>
 	
