@@ -22,6 +22,10 @@
 		<url>https://www.compassion.com/</url>
 	</organization>
 	
+	<properties>
+		<git.projectId>29651485</git.projectId>
+	</properties>
+	
 	<repositories>
 		<repository>
 			<id>jitpack.io</id>

@@ -1,5 +1,12 @@
 ---
+# Elder Research customizations of GitLab's Maven template:
+# https://gitlab.com/gitlab-org/gitlab/blob/master/lib/gitlab/ci/templates/Maven.gitlab-ci.yml
 include:
   project: "ElderResearch/devops/templates/gitlab-ci"
   ref: "0.0.5"
-  file: "/Maven.deploy.gitlab-ci.yml"
+  file: "/Maven.test.gitlab-ci.yml"
+
+deploy:
+  stage: deploy
+  script:
+    - 'mvn $MAVEN_CLI_OPTS deploy'
