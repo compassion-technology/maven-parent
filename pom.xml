@@ -27,12 +27,12 @@
 
   <distributionManagement>
     <repository>
-      <id>eri-releases</id>
-      <url>${eri.artifacts.releases}</url>
+      <id>gitlab-maven</id>
+      <url>https://gitlab.com/api/v4/projects/${git.projectId}/packages/maven</url>
     </repository>
     <snapshotRepository>
-      <id>eri-snapshots</id>
-      <url>${eri.artifacts.snapshots}</url>
+      <id>gitlab-maven</id>
+      <url>https://gitlab.com/api/v4/projects/${git.projectId}/packages/maven</url>
     </snapshotRepository>
   </distributionManagement>
 
