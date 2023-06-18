@@ -25,17 +25,6 @@
     <url>https://gitlab.com/ciorg</url>
   </ciManagement>
 
-  <distributionManagement>
-    <repository>
-      <id>gitlab-maven</id>
-      <url>https://gitlab.com/api/v4/projects/${git.projectId}/packages/maven</url>
-    </repository>
-    <snapshotRepository>
-      <id>gitlab-maven</id>
-      <url>https://gitlab.com/api/v4/projects/${git.projectId}/packages/maven</url>
-    </snapshotRepository>
-  </distributionManagement>
-
   <properties>
     <git.projectId>29651485</git.projectId>
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
@@ -90,7 +79,6 @@
     <application.minimize>false</application.minimize>
 
     <!-- Uploading of binaries/executables/assemblies to hosting/download location (disabled by default) -->
-    <git.projectId />
     <wagon.url>https://gitlab.com/api/v4/projects/${git.projectId}/packages/generic</wagon.url>
     <wagon.toDir>${project.artifactId}/${project.version}</wagon.toDir>
     <wagon.skip>true</wagon.skip>
@@ -99,6 +87,17 @@
   </properties>
 
   <url>https://${git.url.base}</url>
+  
+  <distributionManagement>
+    <repository>
+      <id>gitlab-maven</id>
+      <url>https://gitlab.com/api/v4/projects/${git.projectId}/packages/maven</url>
+    </repository>
+    <snapshotRepository>
+      <id>gitlab-maven</id>
+      <url>https://gitlab.com/api/v4/projects/${git.projectId}/packages/maven</url>
+    </snapshotRepository>
+  </distributionManagement>
 
   <scm>
     <connection>scm:git:ssh://${git.url.base}</connection>
