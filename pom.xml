@@ -522,6 +522,7 @@
           <configuration>
             <flags>-Xmx${application.maxHeapMB}M ${application.vmArgs}</flags>
             <programFile>${application.file}</programFile>
+            <inputFile>${project.build.directory}/${project.artifactId}-${project.version}-shaded.jar</inputFile>
           </configuration>
           <executions>
             <execution>
