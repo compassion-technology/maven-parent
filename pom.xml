@@ -36,7 +36,7 @@
     <source.copy.phase>none</source.copy.phase>
     <source.copy.exclude />
     <relative.source.path>../core/src/main/java</relative.source.path>
-    <maven.compiler.release>11</maven.compiler.release>
+    <maven.compiler.release>17</maven.compiler.release>
 
     <!-- Git URLs -->
     <!-- Also set the project directory to get SCM URLs working. See https://stackoverflow.com/a/48492290/5162458 -->
@@ -47,7 +47,7 @@
     <log4j.version>2.20.0</log4j.version>
 
     <!-- For generating swagger.json by scraping source models and javadoc -->
-    <enunciate.version>2.15.1</enunciate.version>
+    <enunciate.version>2.16.1</enunciate.version>
     <enunciate.disabled>true</enunciate.disabled>
 
     <!-- For boilerplate reduction and delomboking for javadoc -->
@@ -68,6 +68,8 @@
     <swt.artifactId.win>org.eclipse.swt.win32.win32.x86_64</swt.artifactId.win>
     <swt.artifactId.mac>org.eclipse.swt.cocoa.macosx.x86_64</swt.artifactId.mac>
     <swt.artifactId.linux>org.eclipse.swt.gtk.linux.x86_64</swt.artifactId.linux>
+    
+    <junit.version>5.10.0</junit.version>
 
     <!-- These properties are used to create platform-specific executables -->
     <application.maxHeapMB>1024</application.maxHeapMB>
@@ -123,7 +125,7 @@
     <dependency>
       <groupId>org.junit.jupiter</groupId>
       <artifactId>junit-jupiter-engine</artifactId>
-      <version>5.9.3</version>
+      <version>${junit.version}</version>
       <scope>test</scope>
     </dependency>
 
