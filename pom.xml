@@ -383,7 +383,7 @@
         <plugin>
           <groupId>org.apache.maven.plugins</groupId>
           <artifactId>maven-shade-plugin</artifactId>
-          <version>3.5.0</version>
+          <version>3.5.1</version>
           <executions>
             <execution>
               <phase>package</phase>
@@ -393,11 +393,11 @@
             </execution>
           </executions>
           <dependencies>
-            <dependency>
-              <groupId>io.github.edwgiz</groupId>
-              <artifactId>log4j-maven-shade-plugin-extensions</artifactId>
-              <version>${log4j.version}</version>
-            </dependency>
+			<dependency>
+			    <groupId>org.apache.logging.log4j</groupId>
+			    <artifactId>log4j-transform-maven-shade-plugin-extensions</artifactId>
+			    <version>0.1.0</version>
+			</dependency>
           </dependencies>
           <configuration>
             <shadedArtifactAttached>true</shadedArtifactAttached>
@@ -432,8 +432,8 @@
               </filter>
             </filters>
             <transformers>
-              <!-- Correctly handles/merges log4j cache data in a shaded .jar -->
-              <transformer implementation="io.github.edwgiz.log4j.maven.plugins.shade.transformer.Log4j2PluginCacheFileTransformer" />
+				<!-- Correctly handles/merges log4j cache data in a shaded .jar -->
+              <transformer implementation="org.apache.logging.log4j.maven.plugins.shade.transformer.Log4j2PluginCacheFileTransformer" />
               <transformer implementation="org.apache.maven.plugins.shade.resource.ServicesResourceTransformer" />
               <transformer implementation="org.apache.maven.plugins.shade.resource.ManifestResourceTransformer">
                 <mainClass>${application.mainClass}</mainClass>
