@@ -16,10 +16,6 @@
   </organization>
   <inceptionYear>1952</inceptionYear>
 
-  <issueManagement>
-    <system>Jira</system>
-    <url>https://elderresearch.atlassian.net/jira</url>
-  </issueManagement>
   <ciManagement>
     <system>Gitlab CI/CD</system>
     <url>https://gitlab.com/ciorg</url>
@@ -40,11 +36,11 @@
 
     <!-- Git URLs -->
     <!-- Also set the project directory to get SCM URLs working. See https://stackoverflow.com/a/48492290/5162458 -->
-    <git.url.base>github.com/ciorg</git.url.base>
+    <git.url.base>gitlab.com/ciorg</git.url.base>
     <project.directory>maven-parent</project.directory>
 
     <!-- Declare logging version as a property for children to use -->
-    <log4j.version>2.20.0</log4j.version>
+    <log4j.version>2.22.1</log4j.version>
 
     <!-- For generating swagger.json by scraping source models and javadoc -->
     <enunciate.version>2.16.1</enunciate.version>
@@ -60,7 +56,7 @@
     <!-- This is automatically set to "none" for JDK8+ since javadoc issues break the build -->
     <javadoc.doclint>all</javadoc.doclint>
 
-    <jackson.version>2.15.2</jackson.version>
+    <jackson.version>2.16.1</jackson.version>
 
     <!-- These are referenced multiple places so are located here to avoid redundancy and allow for convenient
 		     change since currently there isn't an "official" version of SWT in central -->
@@ -69,7 +65,7 @@
     <swt.artifactId.mac>org.eclipse.swt.cocoa.macosx.x86_64</swt.artifactId.mac>
     <swt.artifactId.linux>org.eclipse.swt.gtk.linux.x86_64</swt.artifactId.linux>
     
-    <junit.version>5.10.0</junit.version>
+    <junit.version>5.10.1</junit.version>
 
     <!-- These properties are used to create platform-specific executables -->
     <application.maxHeapMB>1024</application.maxHeapMB>
@@ -141,7 +137,7 @@
     <dependency>
       <groupId>com.google.auto.service</groupId>
       <artifactId>auto-service</artifactId>
-      <version>1.0.1</version>
+      <version>1.1.1</version>
       <scope>provided</scope>
       <exclusions>
         <!-- See https://groups.google.com/forum/#!topic/guava-discuss/AKBGPca9unw -->
