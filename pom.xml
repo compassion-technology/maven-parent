@@ -82,6 +82,10 @@
     <wagon.skip>true</wagon.skip>
     <wagon.includes>${application.file},${application.file}.exe</wagon.includes>
     <wagon.serverId>gitlab-maven</wagon.serverId>
+    
+    <!-- For building and deploying Docker images -->
+    <aws.ecr.account>870579819025</aws.ecr.account>
+    <aws.ecr.image>${aws.ecr.account}.dkr.ecr.us-east-2.amazonaws.com/${project.artifactId}:${project.version}</aws.ecr.image>
   </properties>
 
   <url>https://${git.url.base}</url>
@@ -538,6 +542,16 @@
             </execution>
           </executions>
         </plugin>
+        <plugin>
+			<groupId>com.google.cloud.tools</groupId>
+			<artifactId>jib-maven-plugin</artifactId>
+			<version>3.4.0</version>
+			<configuration>
+				<to>
+					<image>${aws.ecr.image}</image> 
+				</to>
+			</configuration>
+		</plugin>
       </plugins>
     </pluginManagement>
   </build>
