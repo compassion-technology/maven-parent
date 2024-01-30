@@ -571,12 +571,12 @@
 					<image>${aws.ecr.from}</image>
 				</from>
 				<to>
-					<image>${aws.ecr.image}</image> 
+					<image>${aws.ecr.image}</image>
+					<tags>
+	    	        	<tag>latest</tag>
+		            	<tag>${project.version}</tag>
+		           	</tags> 
 				</to>
-				<tags>
-	            	<tag>latest</tag>
-	            	<tag>${project.version}</tag>
-	           	</tags>
 			</configuration>
 		</plugin>
       </plugins>
