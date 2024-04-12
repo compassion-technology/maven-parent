@@ -47,7 +47,7 @@
     <enunciate.disabled>true</enunciate.disabled>
 
     <!-- For boilerplate reduction and delomboking for javadoc -->
-    <lombok.version>1.18.30</lombok.version>
+    <lombok.version>1.18.32</lombok.version>
     <lombok.plugin.version>1.18.20.0</lombok.plugin.version>
     <!-- lombok.plugin.version>${lombok.version}.0</lombok.version -->
     <lombok.delombok.dir>${project.build.directory}/delombok-for-javadoc</lombok.delombok.dir>
