@@ -238,6 +238,16 @@
         <artifactId>maven-compiler-plugin</artifactId>
         <version>3.11.0</version>
       </plugin>
+      <!-- Make sure regular jars (not created with shade plugin) have correct manifest -->
+      <plugin>
+		  <artifactId>maven-jar-plugin</artifactId>
+		  <configuration>
+			  <archive>
+				  <addDefaultImplementationEntries>true</addDefaultImplementationEntries>
+				  <addDefaultSpecificationEntries>true</addDefaultSpecificationEntries>
+			  </archive>
+		  </configuration>
+	  </plugin>
       <!-- Don't fork process when installing a jar and pin version -->
       <plugin>
         <groupId>org.apache.maven.plugins</groupId>
@@ -567,6 +577,7 @@
 			<artifactId>jib-maven-plugin</artifactId>
 			<version>3.4.0</version>
 			<configuration>
+				<containerizingMode>packaged</containerizingMode>
 				<from>
 					<image>${aws.ecr.from}</image>
 				</from>
