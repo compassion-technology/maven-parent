@@ -56,7 +56,7 @@
     <!-- This is automatically set to "none" for JDK8+ since javadoc issues break the build -->
     <javadoc.doclint>all</javadoc.doclint>
 
-    <jackson.version>2.16.1</jackson.version>
+    <jackson.version>2.17.0</jackson.version>
 
     <!-- These are referenced multiple places so are located here to avoid redundancy and allow for convenient
 		     change since currently there isn't an "official" version of SWT in central -->
@@ -65,11 +65,11 @@
     <swt.artifactId.mac>org.eclipse.swt.cocoa.macosx.x86_64</swt.artifactId.mac>
     <swt.artifactId.linux>org.eclipse.swt.gtk.linux.x86_64</swt.artifactId.linux>
     
-    <junit.version>5.10.1</junit.version>
+    <junit.version>5.10.2</junit.version>
 
     <!-- These properties are used to create platform-specific executables -->
     <application.maxHeapMB>1024</application.maxHeapMB>
-    <application.minJavaVersion>11.0</application.minJavaVersion>
+    <application.minJavaVersion>17.0</application.minJavaVersion>
     <application.vmArgs>-da</application.vmArgs>
     <application.headerType>gui</application.headerType>
     <application.vendor>${project.organization.name}</application.vendor>
