@@ -43,7 +43,7 @@
     <log4j.version>2.22.1</log4j.version>
 
     <!-- For generating swagger.json by scraping source models and javadoc -->
-    <enunciate.version>2.16.1</enunciate.version>
+    <enunciate.version>2.17.1</enunciate.version>
     <enunciate.disabled>true</enunciate.disabled>
 
     <!-- For boilerplate reduction and delomboking for javadoc -->
@@ -218,7 +218,7 @@
       <plugin>
         <groupId>org.apache.maven.plugins</groupId>
         <artifactId>maven-javadoc-plugin</artifactId>
-        <version>3.5.0</version>
+        <version>3.6.3</version>
         <executions>
           <execution>
             <id>attach-javadocs</id>
@@ -236,7 +236,7 @@
       <plugin>
         <groupId>org.apache.maven.plugins</groupId>
         <artifactId>maven-compiler-plugin</artifactId>
-        <version>3.11.0</version>
+        <version>3.13.0</version>
       </plugin>
       <!-- Make sure regular jars (not created with shade plugin) have correct manifest -->
       <plugin>
@@ -255,7 +255,7 @@
       <plugin>
         <groupId>org.apache.maven.plugins</groupId>
         <artifactId>maven-source-plugin</artifactId>
-        <version>3.3.0</version>
+        <version>3.3.1</version>
         <executions>
           <execution>
             <id>attach-sources</id>
@@ -270,7 +270,7 @@
       <plugin>
         <groupId>org.codehaus.mojo</groupId>
         <artifactId>build-helper-maven-plugin</artifactId>
-        <version>3.4.0</version>
+        <version>3.5.0</version>
         <executions>
           <execution>
             <id>parse-version</id>
@@ -397,7 +397,7 @@
         <plugin>
           <groupId>org.apache.maven.plugins</groupId>
           <artifactId>maven-shade-plugin</artifactId>
-          <version>3.5.1</version>
+          <version>3.5.3</version>
           <executions>
             <execution>
               <phase>package</phase>
@@ -485,7 +485,7 @@
         <plugin>
           <groupId>com.akathist.maven.plugins.launch4j</groupId>
           <artifactId>launch4j-maven-plugin</artifactId>
-          <version>2.4.1</version>
+          <version>2.5.0</version>
           <executions>
             <execution>
               <id>l4j-gui</id>
@@ -578,7 +578,7 @@
         <plugin>
 			<groupId>com.google.cloud.tools</groupId>
 			<artifactId>jib-maven-plugin</artifactId>
-			<version>3.4.0</version>
+			<version>3.4.2</version>
 			<configuration>
 				<containerizingMode>packaged</containerizingMode>
 				<from>
