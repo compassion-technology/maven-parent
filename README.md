@@ -18,11 +18,16 @@ Your `~/.m2/settings.xml` should look like the following:
 				<httpHeaders>
 					<property>
 						<name>Private-Token</name>
-						<value>YOUR_GITLAB_ACCSES_TOKEN</value>
+						<value>glpat-*************</value>
 					</property>
 				</httpHeaders>
+				<httpConfiguration>
+					<all>
+						<usePreemptive>true</usePreemptive>
+					</all>
+				</httpConfiguration>
 			</configuration>
-    	</server>
+		</server>
 	</servers>
 	<profiles>
 		<profile>
@@ -36,13 +41,12 @@ Your `~/.m2/settings.xml` should look like the following:
 					<url>https://jitpack.io</url>
 				</repository>
 				<repository>
-			    	<id>gitlab-maven</id>
-			    	<name>GitLab Maven Packages - Data Works group</name>
-			    	<url>https://gitlab.com/api/v4/groups/11537535/-/packages/maven</url>
-		  		</repository>
+					<id>gitlab-maven</id>
+					<name>GitLab Maven Packages - CI</name>
+					<url>https://gitlab.com/api/v4/groups/7156077/-/packages/maven</url>
+				</repository>
 			</repositories>
 		</profile>
 	</profiles>
 </settings>
-
 ```
