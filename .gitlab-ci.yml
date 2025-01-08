@@ -10,7 +10,7 @@ image: maven:3-amazoncorretto-21
 # To keep cache across branches add 'key: "$CI_JOB_NAME"'
 cache:
   paths:
-    - .m2/repository
+    - $CI_PROJECT_DIR/.m2/repository
 
 test:
   stage: test
