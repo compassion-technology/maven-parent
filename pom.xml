@@ -25,6 +25,7 @@
     <git.projectId>29651485</git.projectId>
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
     <project.generatedSource.directory>${project.build.directory}/generated-sources</project.generatedSource.directory>
+    <maven.compiler.release>17</maven.compiler.release>
 
     <!-- These properties help with cross-compiling to a different Java version for backwards compatibility. If you
 		     bind the copy phase to "generate-sources" and specify the sibling module with the current sources, the
@@ -32,7 +33,6 @@
     <source.copy.phase>none</source.copy.phase>
     <source.copy.exclude />
     <relative.source.path>../core/src/main/java</relative.source.path>
-    <maven.compiler.release>17</maven.compiler.release>
 
     <!-- Git URLs -->
     <!-- Also set the project directory to get SCM URLs working. See https://stackoverflow.com/a/48492290/5162458 -->
@@ -43,11 +43,11 @@
     <log4j.version>2.22.1</log4j.version>
 
     <!-- For generating swagger.json by scraping source models and javadoc -->
-    <enunciate.version>2.17.1</enunciate.version>
+    <enunciate.version>2.18.1</enunciate.version>
     <enunciate.disabled>true</enunciate.disabled>
 
     <!-- For boilerplate reduction and delomboking for javadoc -->
-    <lombok.version>1.18.34</lombok.version>
+    <lombok.version>1.18.36</lombok.version>
     <lombok.plugin.version>1.18.20.0</lombok.plugin.version>
     <!-- lombok.plugin.version>${lombok.version}.0</lombok.version -->
     <lombok.delombok.dir>${project.build.directory}/delombok-for-javadoc</lombok.delombok.dir>
@@ -56,7 +56,7 @@
     <!-- This is automatically set to "none" for JDK8+ since javadoc issues break the build -->
     <javadoc.doclint>all</javadoc.doclint>
 
-    <jackson.version>2.17.0</jackson.version>
+    <jackson.version>2.18.2</jackson.version>
 
     <!-- These are referenced multiple places so are located here to avoid redundancy and allow for convenient
 		     change since currently there isn't an "official" version of SWT in central -->
@@ -66,7 +66,7 @@
     <swt.artifactId.mac.x86>org.eclipse.swt.cocoa.macosx.x86_64</swt.artifactId.mac.x86>
     <swt.artifactId.linux>org.eclipse.swt.gtk.linux.x86_64</swt.artifactId.linux>
     
-    <junit.version>5.10.2</junit.version>
+    <junit.version>5.11.4</junit.version>
 
     <!-- These properties are used to create platform-specific executables -->
     <application.maxHeapMB>1024</application.maxHeapMB>
@@ -411,7 +411,7 @@
 			<dependency>
 			    <groupId>org.apache.logging.log4j</groupId>
 			    <artifactId>log4j-transform-maven-shade-plugin-extensions</artifactId>
-			    <version>0.1.0</version>
+			    <version>0.2.0</version>
 			</dependency>
 			<dependency>
 				<groupId>org.apache.cxf.build-utils</groupId>
