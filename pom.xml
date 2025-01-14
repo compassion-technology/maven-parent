@@ -258,6 +258,11 @@
         <groupId>org.apache.maven.plugins</groupId>
         <artifactId>maven-compiler-plugin</artifactId>
         <version>3.13.0</version>
+        <configuration>
+        	<compilerArgs>
+        		<compilerArg>-proc:full</compilerArg>
+        	</compilerArgs>
+        </configuration>
       </plugin>
       <!-- Make sure regular jars (not created with shade plugin) have correct manifest -->
       <plugin>
