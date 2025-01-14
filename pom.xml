@@ -60,9 +60,10 @@
 
     <!-- These are referenced multiple places so are located here to avoid redundancy and allow for convenient
 		     change since currently there isn't an "official" version of SWT in central -->
-    <swt.groupId>org.eclipse.swt</swt.groupId>
+    <swt.groupId>org.eclipse.platform</swt.groupId>
     <swt.artifactId.win>org.eclipse.swt.win32.win32.x86_64</swt.artifactId.win>
-    <swt.artifactId.mac>org.eclipse.swt.cocoa.macosx.x86_64</swt.artifactId.mac>
+    <swt.artifactId.mac.arm>org.eclipse.swt.cocoa.macosx.aarch64</swt.artifactId.mac.arm>
+    <swt.artifactId.mac.x86>org.eclipse.swt.cocoa.macosx.x86_64</swt.artifactId.mac.x86>
     <swt.artifactId.linux>org.eclipse.swt.gtk.linux.x86_64</swt.artifactId.linux>
     
     <junit.version>5.10.2</junit.version>
