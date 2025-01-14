@@ -185,14 +185,20 @@
 					<goals><goal>enforce</goal></goals>
 					<configuration>
               			<rules>
-                			<requireReleaseDeps>
-	                  			<message>SNAPSHOT dependencies detected</message>
-    	            		</requireReleaseDeps>
+							<requireReproducibleBuilds implementation="org.scijava.maven.plugin.enforcer.RequireReproducibleBuilds" />
         	      		</rules>
             	  		<fail>${enforce.release.deps}</fail>
 	            	</configuration>
           		</execution>
     	    </executions>
+    	    <dependencies>
+	    	    <dependency>
+				    <groupId>org.scijava</groupId>
+				    <artifactId>scijava-maven-plugin</artifactId>
+				    <version>3.0.0</version>
+				</dependency>
+			</dependencies>
+
 		</plugin>
     
       <!-- Delombok sources for plugins (like Javadoc) that expect "vanilla" Java sources -->
