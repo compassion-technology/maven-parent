@@ -26,6 +26,7 @@
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
     <project.generatedSource.directory>${project.build.directory}/generated-sources</project.generatedSource.directory>
     <maven.compiler.release>17</maven.compiler.release>
+    <enforce.release.deps>false</enforce.release.deps>
 
     <!-- These properties help with cross-compiling to a different Java version for backwards compatibility. If you
 		     bind the copy phase to "generate-sources" and specify the sibling module with the current sources, the
@@ -175,6 +176,25 @@
   <build>
     <defaultGoal>verify</defaultGoal>
     <plugins>
+		<plugin>
+			<artifactId>maven-enforcer-plugin</artifactId>
+			<version>3.5.0</version>
+			<executions>
+				<execution>
+					<id>enforce-no-snapshots</id>	
+					<goals><goal>enforce</goal></goals>
+					<configuration>
+              			<rules>
+                			<requireReleaseDeps>
+	                  			<message>SNAPSHOT dependencies detected</message>
+    	            		</requireReleaseDeps>
+        	      		</rules>
+            	  		<fail>${enforce.release.deps}</fail>
+	            	</configuration>
+          		</execution>
+    	    </executions>
+		</plugin>
+    
       <!-- Delombok sources for plugins (like Javadoc) that expect "vanilla" Java sources -->
       <plugin>
         <groupId>org.projectlombok</groupId>
