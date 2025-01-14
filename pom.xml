@@ -642,7 +642,20 @@
       </activation>
       <properties>
         <system.platform>mac</system.platform>
-        <system.swt.artifactId>${swt.artifactId.mac}</system.swt.artifactId>
+        <system.swt.artifactId>${swt.artifactId.mac.x86}</system.swt.artifactId>
+      </properties>
+    </profile>
+    <profile>
+      <id>host-is-mac-arm</id>
+      <activation>
+        <os>
+          <family>mac</family>
+          <arch>aarch64</arch>
+        </os>
+      </activation>
+      <properties>
+        <system.platform>mac</system.platform>
+        <system.swt.artifactId>${swt.artifactId.mac.arm}</system.swt.artifactId>
       </properties>
     </profile>
     <profile>
