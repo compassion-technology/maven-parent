@@ -87,7 +87,7 @@
     
     <!-- For building and deploying Docker images -->
     <aws.ecr.account>870579819025</aws.ecr.account>
-    <aws.ecr.image>${aws.ecr.account}.dkr.ecr.us-east-2.amazonaws.com/${project.artifactId}:${project.version}</aws.ecr.image>
+    <aws.ecr.image>${aws.ecr.account}.dkr.ecr.us-east-2.amazonaws.com/${project.artifactId}</aws.ecr.image>
     <aws.ecr.from>eclipse-temurin:${maven.compiler.release}-jre</aws.ecr.from>
   </properties>
 
