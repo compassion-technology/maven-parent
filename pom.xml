@@ -23,6 +23,8 @@
 
   <properties>
     <git.projectId>29651485</git.projectId>
+    <git.projectPath>jdimeo/ci-maven-parent</git.projectPath>
+    
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
     <project.generatedSource.directory>${project.build.directory}/generated-sources</project.generatedSource.directory>
     <maven.compiler.release>17</maven.compiler.release>
@@ -79,7 +81,7 @@
     <application.minimize>false</application.minimize>
 
     <!-- Uploading of binaries/executables/assemblies to hosting/download location (disabled by default) -->
-    <wagon.url>https://gitlab.com/api/v4/projects/${git.projectId}/packages/generic</wagon.url>
+    <wagon.url>https://maven.pkg.github.com/${git.projectPath}</wagon.url>
     <wagon.toDir>${project.artifactId}/${project.version}</wagon.toDir>
     <wagon.skip>true</wagon.skip>
     <wagon.includes>${application.file},${application.file}.exe</wagon.includes>
@@ -95,12 +97,14 @@
   
   <distributionManagement>
     <repository>
-      <id>gitlab-maven</id>
-      <url>https://gitlab.com/api/v4/projects/${git.projectId}/packages/maven</url>
+      <id>github</id>
+      <name>GitHub Packages</name>
+      <url>https://maven.pkg.github.com/${git.projectPath}</url>
     </repository>
     <snapshotRepository>
-      <id>gitlab-maven</id>
-      <url>https://gitlab.com/api/v4/projects/${git.projectId}/packages/maven</url>
+      <id>github</id>
+      <name>GitHub Packages</name>
+      <url>https://maven.pkg.github.com/${git.projectPath}</url>
     </snapshotRepository>
   </distributionManagement>
 
