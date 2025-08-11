@@ -23,8 +23,6 @@ jobs:
         java-version: '21'
         distribution: 'temurin'
         cache: maven
-    - name: Test with Maven
-      run: mvn $MAVEN_CLI_OPTS test
     - name: Deploy with Maven
-      run: mvn $MAVEN_CLI_OPTS test
+      run: mvn $MAVEN_CLI_OPTS deploy
         
