@@ -23,7 +23,7 @@
 
   <properties>
     <git.projectId>29651485</git.projectId>
-    <git.projectPath>jdimeo/ci-maven-parent</git.projectPath>
+    <git.projectPath>compassion-technology/maven-parent</git.projectPath>
     
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
     <project.generatedSource.directory>${project.build.directory}/generated-sources</project.generatedSource.directory>
