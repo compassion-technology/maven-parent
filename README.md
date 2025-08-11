@@ -50,3 +50,17 @@ Your `~/.m2/settings.xml` should look like the following:
 	</profiles>
 </settings>
 ```
+
+## Troublshooting
+
+Make sure you have a valid Gitlab Personal Access Token with API read access and the xml file is located at `<user-root>/.m2/settings.xml`. 
+
+If you had a previous failures running `mvn`, you may need to clear the cache in `~/.m2/repository/com/compassion/`.  Then re-run `mvn`.
+
+After getting `mvn` to execute, I got the following compiler error...  
+```sh
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.13.0:compile (default-compile) on project cof-api: 
+Fatal error compiling: error: invalid flag: -proc:full -> [Help 1]
+```
+This error was solved by upgrading to Java 21+ instead of Java 17
+

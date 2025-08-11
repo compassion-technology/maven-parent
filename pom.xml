@@ -5,7 +5,7 @@
 
   <groupId>com.compassion</groupId>
   <artifactId>maven-parent</artifactId>
-  <version>2.4.5-SNAPSHOT</version>
+  <version>2.4.7-SNAPSHOT</version>
   <packaging>pom</packaging>
 
   <name>Compassion Maven Parent</name>
@@ -28,6 +28,7 @@
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
     <project.generatedSource.directory>${project.build.directory}/generated-sources</project.generatedSource.directory>
     <maven.compiler.release>17</maven.compiler.release>
+    <maven.compiler.args>-proc:full</maven.compiler.args>
     <enforce.release.deps>false</enforce.release.deps>
 
     <!-- These properties help with cross-compiling to a different Java version for backwards compatibility. If you
@@ -270,7 +271,7 @@
         <version>3.13.0</version>
         <configuration>
         	<compilerArgs>
-        		<compilerArg>-proc:full</compilerArg>
+        		<compilerArg>${maven.compiler.args}</compilerArg>
         	</compilerArgs>
         </configuration>
       </plugin>
@@ -698,5 +699,16 @@
         <javadoc.doclint>none</javadoc.doclint>
       </properties>
     </profile>
+    
+    <!-- The proc:full arg is introduced in Java 21+ -->
+    <profile>
+    	<id>legacy-compiler-args</id>
+    	<activation>
+    		<jdk>(,21)</jdk>
+    	</activation>
+    	<properties>
+    		<maven.compiler.args>-nowarn</maven.compiler.args>
+    	</properties>
+  	</profile>
   </profiles>
 </project>
