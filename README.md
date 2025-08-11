@@ -13,20 +13,9 @@ Your `~/.m2/settings.xml` should look like the following:
 
 	<servers>
 		<server>
-			<id>gitlab-maven</id>
-			<configuration>
-				<httpHeaders>
-					<property>
-						<name>Private-Token</name>
-						<value>glpat-*************</value>
-					</property>
-				</httpHeaders>
-				<httpConfiguration>
-					<all>
-						<usePreemptive>true</usePreemptive>
-					</all>
-				</httpConfiguration>
-			</configuration>
+			<id>github-maven</id>
+			<username>USERNAME</username>
+			<password>TOKEN</password>
 		</server>
 	</servers>
 	<profiles>
@@ -41,9 +30,9 @@ Your `~/.m2/settings.xml` should look like the following:
 					<url>https://jitpack.io</url>
 				</repository>
 				<repository>
-					<id>gitlab-maven</id>
-					<name>GitLab Maven Packages - CI</name>
-					<url>https://gitlab.com/api/v4/groups/7156077/-/packages/maven</url>
+					<id>github-maven</id>
+					<name>GitHub Maven Packages - CI</name>
+					<url>https://maven.pkg.github.com/compassion-technology</url>
 				</repository>
 			</repositories>
 		</profile>
