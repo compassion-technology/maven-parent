@@ -25,4 +25,6 @@ jobs:
         cache: maven
     - name: Deploy with Maven
       run: mvn $MAVEN_CLI_OPTS deploy
+      env:
+        GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         
