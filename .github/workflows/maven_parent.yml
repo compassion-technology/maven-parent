@@ -2,13 +2,15 @@ name: Java CI with Maven
 
 on:
   push:
-    branches: [ "main" ]
+    branches:
+      - "main"
   pull_request:
-    branches: [ "main" ]
+    branches:
+      - "main"
 
 jobs:
   build:
-    uses: compassion-technology/maven-parent/.github/workflows/maven.yml@main
+    uses: ./.github/workflows/maven.yml
     secrets:
       token: ${{ secrets.GITHUB_TOKEN }}
         
