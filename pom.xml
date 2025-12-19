@@ -44,7 +44,7 @@
     <project.directory>maven-parent</project.directory>
 
     <!-- Declare logging version as a property for children to use -->
-    <log4j.version>2.22.1</log4j.version>
+    <log4j.version>2.25.3</log4j.version>
 
     <!-- For generating swagger.json by scraping source models and javadoc -->
     <enunciate.version>2.18.1</enunciate.version>
